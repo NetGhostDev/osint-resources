@@ -473,6 +473,7 @@ A curated collection of open source intelligence tools, websites, and resources 
 |------|-------------|------|
 | <a href="https://www.suncalc.org" target="_blank" rel="noopener noreferrer">SunCalc</a> | Estimate time of day and date from shadow direction in photos | 🆓 |
 | <a href="https://geospy.web.app" target="_blank" rel="noopener noreferrer">GeoSpy</a> | AI-based geolocation estimation from image content | 🆓 |
+| <a href="https://geosolver.app/" target="_blank" rel="noopener noreferrer">GeoSolver</a> | Paid AI-assisted photo geolocation with visible-clue reasoning; treat estimates as hypotheses and cross-check with maps and independent sources | 💰 📝 |
 | <a href="https://geohints.com" target="_blank" rel="noopener noreferrer">GeoHints</a> | Reference for identifying locations via traffic lights, bollards, road signs. Manual reference tool | 🆓 |
 | <a href="https://calculator.ipvm.com" target="_blank" rel="noopener noreferrer">IPVM Camera Calculator</a> | Simulate camera viewing angles for geolocation from surveillance imagery | 🆓 |
 | <a href="https://peakvisor.com" target="_blank" rel="noopener noreferrer">PeakVisor</a> | Mountain identification from photos using terrain profiles | 🆓 |
