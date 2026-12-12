@@ -123,6 +123,7 @@ A curated collection of open source intelligence tools, websites, and resources 
 | <a href="https://www.fbdownloader.com" target="_blank" rel="noopener noreferrer">Facebook Video Downloader</a> | Download public Facebook videos by URL | 🆓 |
 | <a href="https://haveibeenzuckered.com" target="_blank" rel="noopener noreferrer">HaveIBeenZuckered</a> | Check if a phone number is in the 533M Facebook data breach | 🆓 |
 | <a href="https://graph.tips/beta/" target="_blank" rel="noopener noreferrer">Sowdust FB Graph Search</a> | Simplified interface for Facebook search after Graph Search closure | 🆓 |
+| <a href="https://peekvoya.com/" target="_blank" rel="noopener noreferrer">PeekVoya</a> | Free anonymous Facebook viewer for browsing public profiles, posts, photos, and reels, with video download support. No login required | 🆓 |
 
 ### Instagram
 
