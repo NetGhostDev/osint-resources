@@ -57,6 +57,7 @@ A curated collection of open source intelligence tools, websites, and resources 
 | Tool | Description | Tags |
 |------|-------------|------|
 | <a href="https://whatsmyname.app" target="_blank" rel="noopener noreferrer">WhatsMyName</a> | Search a username across 270+ platforms simultaneously | 🆓 |
+| <a href="https://usersearch.com/" target="_blank" rel="noopener noreferrer">UserSearch</a> | Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid | 💰 📝 (full access) |
 | <a href="https://namechk.com" target="_blank" rel="noopener noreferrer">Namechk</a> | Check username availability and presence across 100+ platforms | 🆓 |
 | <a href="https://namecheckup.com" target="_blank" rel="noopener noreferrer">NameCheckup</a> | Username and domain availability check across major platforms | 🆓 |
 | <a href="https://lullar-com-3.appspot.com" target="_blank" rel="noopener noreferrer">Lullar</a> | Search a username across social networks and forums | 🆓 |
